@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bond Film Picker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Bond Film Picker</h1>
+    <p>Enter the date and weather to get your Bond film.</p>
+
+    <div class="card">
+      <label for="dateInput">Date:</label>
+      <input type="date" id="dateInput" />
+
+      <label for="weatherInput">Weather:</label>
+      <select id="weatherInput">
+        <option value="">Select weather</option>
+        <option>Sunny</option>
+        <option>Partly Sunny</option>
+        <option>Cloudy</option>
+        <option>Overcast</option>
+        <option>Light Rain</option>
+        <option>Heavy Rain</option>
+        <option>Stormy</option>
+        <option>Windy</option>
+        <option>Foggy</option>
+        <option>Snowy</option>
+        <option>Icy / Frosty</option>
+      </select>
+
+      <button id="goBtn">Go</button>
+    </div>
+
+    <div id="result" class="card hidden">
+      <h2>Your Film:</h2>
+      <p id="filmName"></p>
+      <button id="resetBtn">Pick Again</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
